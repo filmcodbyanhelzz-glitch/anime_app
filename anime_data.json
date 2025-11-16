@@ -1,0 +1,62 @@
+{
+  "86": {
+    "title_ru": "86 — ВОСЕМЬДЕСЯТ ШЕСТЬ",
+    "title_en": "86 - EIGHTY SIX",
+    "poster_url": "https://placehold.co/400x560/000000/FACC15?text=86%20Poster",
+    "description": "Эпическая военная научно-фантастическая драма, повествующая о безымянных солдатах, известных как 'Восемьдесят Шесть', которые вынуждены сражаться в войне, которая, по утверждению их республики, ведется полностью беспилотными машинами. Это история о цене войны и человечности.",
+    "status": "Завершено",
+    "rating": "9.1/10",
+    "seasons": [
+      {
+        "name": "1 СЕЗОН",
+        "episodes": [
+          {
+            "id": "s1e1",
+            "title": "Серия 1: Смерть – это не конец",
+            "video_url": "https://www.youtube.com/embed/n4K_YjW212Q"
+          },
+          {
+            "id": "s1e2",
+            "title": "Серия 2: Позывной 'Копье'",
+            "video_url": "https://www.youtube.com/embed/n4K_YjW212Q"
+          }
+        ]
+      },
+      {
+        "name": "2 СЕЗОН",
+        "episodes": [
+          {
+            "id": "s2e1",
+            "title": "Серия 1: Имя, которое я дал тебе",
+            "video_url": "https://www.youtube.com/embed/rV58m3mR4f0"
+          },
+          {
+            "id": "s2e2",
+            "title": "Серия 2: Наш последний дом",
+            "video_url": "https://www.youtube.com/embed/rV58m3mR4f0"
+          }
+        ]
+      }
+    ]
+  },
+  "GURREN_LAGANN": {
+    "title_ru": "ГАРЕН-ЛАГАНН",
+    "title_en": "GURREN LAGANN",
+    "poster_url": "https://placehold.co/400x560/000000/FACC15?text=Gurren%20Lagann%20Poster",
+    "description": "Энергичное и захватывающее аниме о двух молодых людях, которые прорываются на поверхность из-под земли, чтобы сразиться со злом и обрести свободу. Отличается невероятным масштабом и пафосом.",
+    "status": "Завершено",
+    "rating": "9.5/10",
+    "seasons": [
+      {
+        "name": "1 СЕЗОН",
+        "episodes": [
+          {
+            "id": "gl_s1e1",
+            "title": "Серия 1: Пробей небеса!",
+            "video_url": "https://www.youtube.com/embed/yFmYw4K55qg"
+          }
+        ]
+      }
+    ]
+  }
+}
